@@ -41,6 +41,25 @@ export interface Service {
   updated_at: string;
 }
 
+/** Producto del catálogo (se consulta por WhatsApp) */
+export interface Product {
+  id: string;
+  name: string;
+  description: string | null;
+  category: string | null;
+  /** Tamaño o presentación, ej: "100 ml" */
+  presentation: string | null;
+  /** null = "Consultar precio" */
+  price: number | null;
+  /** Nombres de archivo en el bucket "productos". La primera es la portada. */
+  images: string[];
+  is_active: boolean;
+  in_stock: boolean;
+  is_featured: boolean;
+  created_at: string;
+  updated_at: string;
+}
+
 export interface Client {
   id: string;
   full_name: string;
