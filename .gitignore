@@ -41,3 +41,7 @@ yarn-error.log*
 next-env.d.ts
 
 /src/generated/prisma
+
+# respaldos de la base (datos personales de clientes: nunca al repo)
+backup*.sql
+*.bundle
